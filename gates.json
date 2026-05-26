@@ -1,0 +1,26 @@
+{
+    "gate_01": {
+        "name": "بوابة المجموعة الثقافية",
+        "status": "Open",
+        "direction": "Both",
+        "current_count": 74,
+        "lat": 36.38,
+        "lon": 43.14
+    },
+    "gate_02": {
+        "name": "بوابة الملعب",
+        "status": "admin",
+        "direction": "123",
+        "current_count": 89,
+        "lat": 36.388,
+        "lon": 43.148
+    },
+    "gate_03": {
+        "name": "بوابة الهندسة",
+        "status": "Closed",
+        "direction": "Entry",
+        "current_count": 0,
+        "lat": 36.383,
+        "lon": 43.142
+    }
+}
